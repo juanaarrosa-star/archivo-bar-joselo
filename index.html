@@ -1,0 +1,315 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Archivo del Bar de Joselo — Cabo Polonio</title>
+<meta name="description" content="Un archivo digital armado con fotografías, cartas, el cuaderno de plantas y recuerdos del Bar de Joselo, en Cabo Polonio.">
+ 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Caveat:wght@500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+ 
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+ 
+<div class="grano" aria-hidden="true"></div>
+ 
+<!-- ============ HERO ============ -->
+<header class="hero" id="inicio">
+  <div class="hero-nav">
+    <span class="marca">Archivo del<br>Bar de Joselo</span>
+    <span class="lugar">Cabo&nbsp;Polonio</span>
+  </div>
+ 
+  <div class="hero-contenido">
+    <p class="eyebrow">— un archivo vivo —</p>
+    <h1>El Bar de Joselo<br>sigue guardando<br>historias.</h1>
+    <p class="hero-bajada">Un archivo armado por Oscar con lo que fue quedando del bar a lo largo de los años. No hay un orden para recorrerlo.</p>
+    <a href="#mesa" class="btn-entrar">Descubrir el archivo ↓</a>
+  </div>
+ 
+  <div class="hero-farol" aria-hidden="true"></div>
+</header>
+ 
+<!-- ============ INTRO ============ -->
+<section class="intro" id="sobre">
+  <div class="intro-caja">
+    <p class="eyebrow eyebrow--claro">— sobre este lugar —</p>
+    <h2>Un lugar que no empieza<br>ni termina en una película</h2>
+    <p>El corto cuenta unos días puntuales de la vida de Joselo. Pero el bar, y la comunidad que se mueve alrededor de él, existen desde mucho antes de esos días — y siguen existiendo después.</p>
+    <p>Cada objeto de este archivo deja ver un fragmento de la historia del lugar y de quienes lo habitaron: fotografías, cartas, páginas sueltas del cuaderno de plantas de Joselo y recuerdos que fueron dejando vecinos y visitantes de Cabo Polonio a lo largo de los años.</p>
+    <p class="intro-firma">— archivo mantenido por Oscar</p>
+  </div>
+</section>
+ 
+<!-- ============ MESA DEL ARCHIVO ============ -->
+<section class="mesa" id="mesa">
+ 
+  <div class="mesa-encabezado">
+    <p class="eyebrow">— la mesa del archivo —</p>
+    <h2>Elegí qué abrir</h2>
+    <p>Ningún orden. Tocá un objeto de la mesa para abrirlo.</p>
+  </div>
+ 
+  <div class="mesa-interactiva">
+    <img src="img/HERO.png" alt="La mesa del archivo, vista desde arriba: el cuaderno de plantas, cartas, fotografías y el mate de Joselo" loading="lazy" onerror="this.closest('.mesa-interactiva').classList.add('sin-imagen')">
+ 
+    <a href="#lb-libro-02" class="hotspot" data-label="El libro de visitas" style="top:23%; left:11%; width:37%; height:37%;"></a>
+    <a href="#lb-cuaderno-tapa" class="hotspot" data-label="Cuaderno de Plantas" style="top:7%; left:48%; width:21%; height:28%;"></a>
+    <a href="#lb-foto-02" class="hotspot" data-label="El bar lleno" style="top:1%; left:70%; width:29%; height:36%;"></a>
+    <a href="#lb-foto-01" class="hotspot" data-label="Joselo y Tufi" style="top:64%; left:18%; width:25%; height:27%;"></a>
+    <a href="#lb-carta-02" class="hotspot" data-label="La carta de Joselo" style="top:35%; left:44%; width:35%; height:20%;"></a>
+    <a href="#lb-carta-01" class="hotspot" data-label="Carta de un visitante" style="top:67%; left:56%; width:22%; height:12%;"></a>
+    <a href="#lb-objeto-02" class="hotspot" data-label="El mate" style="top:38%; left:80%; width:13%; height:27%;"></a>
+ 
+    <span class="mesa-interactiva-pie">Pasá el mouse (o tocá) sobre la mesa.</span>
+  </div>
+ 
+  <p class="mesa-o-lista">¿Preferís una lista? Abrí por carpeta acá abajo:</p>
+ 
+  <div class="objetos-mesa">
+ 
+    <!-- FOTOGRAFÍAS -->
+    <details class="objeto objeto--fotos">
+      <summary>
+        <span class="objeto-visual" aria-hidden="true">
+          <span class="foto-clip"></span>
+          <span class="foto-clip foto-clip--2"></span>
+        </span>
+        <span class="objeto-texto">
+          <span class="objeto-num">I.</span>
+          <span class="objeto-nombre">Fotografías</span>
+          <span class="objeto-desc">Joselo, Tufi y el bar lleno</span>
+        </span>
+      </summary>
+ 
+      <div class="panel panel--fotos">
+        <div class="grilla-media">
+ 
+          <a href="#lb-foto-01" class="item-media">
+            <img src="img/Joselo joven con Tufi.png" alt="Joselo joven junto a Tufi, frente al bar" loading="lazy" onerror="this.parentElement.classList.add('sin-imagen')">
+            <span class="pie-media">Primer verano con Tufi.</span>
+          </a>
+ 
+          <a href="#lb-foto-02" class="item-media">
+            <img src="img/El bar lleno.png" alt="El bar lleno de gente una noche, con luz de velas" loading="lazy" onerror="this.parentElement.classList.add('sin-imagen')">
+            <span class="pie-media">Después del temporal.</span>
+          </a>
+ 
+          <a href="#lb-foto-03" class="item-media">
+            <img src="img/fachada-bar-de-joselo.png" alt="La fachada del bar de Joselo, en Cabo Polonio" loading="lazy" onerror="this.parentElement.classList.add('sin-imagen')">
+            <span class="pie-media">El bar, desde afuera.</span>
+          </a>
+ 
+        </div>
+      </div>
+    </details>
+ 
+    <!-- CUADERNO DE PLANTAS -->
+    <details class="objeto objeto--cuaderno">
+      <summary>
+        <span class="objeto-visual" aria-hidden="true">
+          <span class="cuaderno-tapa"></span>
+        </span>
+        <span class="objeto-texto">
+          <span class="objeto-num">II.</span>
+          <span class="objeto-nombre">Cuaderno de plantas</span>
+          <span class="objeto-desc">Anotaciones sueltas de Joselo</span>
+        </span>
+      </summary>
+ 
+      <div class="panel panel--cuaderno">
+        <div class="grilla-media">
+ 
+          <a href="#lb-cuaderno-tapa" class="item-media">
+            <img src="img/CUADERNO DE PLANTAS-Tapa.png" alt="Tapa de cuero gastada del cuaderno de plantas de Joselo" loading="lazy" onerror="this.parentElement.classList.add('sin-imagen')">
+            <span class="pie-media">Cuaderno de Plantas</span>
+          </a>
+ 
+          <a href="#lb-cuaderno-indice" class="item-media">
+            <img src="img/Índice.png" alt="Índice del cuaderno con nombres de plantas" loading="lazy" onerror="this.parentElement.classList.add('sin-imagen')">
+            <span class="pie-media">Índice</span>
+          </a>
+ 
+          <a href="#lb-cuaderno-floripondio" class="item-media">
+            <img src="img/Página del Floripondio.png" alt="Página con el dibujo botánico del floripondio" loading="lazy" onerror="this.parentElement.classList.add('sin-imagen')">
+            <span class="pie-media">Floripondio</span>
+          </a>
+ 
+        </div>
+      </div>
+    </details>
+ 
+    <!-- CARTAS -->
+    <details class="objeto objeto--cartas">
+      <summary>
+        <span class="objeto-visual" aria-hidden="true">
+          <span class="carta-sobre"></span>
+        </span>
+        <span class="objeto-texto">
+          <span class="objeto-num">III.</span>
+          <span class="objeto-nombre">Cartas</span>
+          <span class="objeto-desc">Lo que dejaron quienes pasaron</span>
+        </span>
+      </summary>
+ 
+      <div class="panel panel--cartas">
+        <div class="grilla-media">
+ 
+          <a href="#lb-carta-01" class="item-media">
+            <img src="img/carta-de-un-visitante.png" alt="Carta manuscrita de un visitante, papel amarillento" loading="lazy" onerror="this.parentElement.classList.add('sin-imagen')">
+            <span class="pie-media">De un visitante</span>
+          </a>
+ 
+          <a href="#lb-carta-02" class="item-media">
+            <img src="img/Carta escrita por Joselo (nunca enviada).png" alt="Carta manuscrita inconclusa, escrita por Joselo" loading="lazy" onerror="this.parentElement.classList.add('sin-imagen')">
+            <span class="pie-media">De Joselo — nunca enviada</span>
+          </a>
+ 
+        </div>
+      </div>
+    </details>
+ 
+    <!-- LIBRO DE VISITAS -->
+    <details class="objeto objeto--libro">
+      <summary>
+        <span class="objeto-visual" aria-hidden="true">
+          <span class="libro-tapa"></span>
+        </span>
+        <span class="objeto-texto">
+          <span class="objeto-num">IV.</span>
+          <span class="objeto-nombre">Libro de visitas</span>
+          <span class="objeto-desc">Dos páginas, distintas letras</span>
+        </span>
+      </summary>
+ 
+      <div class="panel panel--libro">
+        <div class="grilla-libro-fotos">
+          <a href="#lb-libro-01" class="item-media">
+            <img src="img/Libro abierto.png" alt="Libro de visitas abierto, con mensajes escritos a mano" loading="lazy" onerror="this.parentElement.classList.add('sin-imagen')">
+            <span class="pie-media">«Gracias por abrir aunque llegamos tarde.»</span>
+          </a>
+          <a href="#lb-libro-02" class="item-media">
+            <img src="img/libroabierto2.png" alt="Otra página del libro de visitas, con más mensajes escritos a mano" loading="lazy" onerror="this.parentElement.classList.add('sin-imagen')">
+            <span class="pie-media">«Prometimos volver.»</span>
+          </a>
+        </div>
+      </div>
+    </details>
+ 
+    <!-- MAPA -->
+    <details class="objeto objeto--mapa">
+      <summary>
+        <span class="objeto-visual" aria-hidden="true">
+          <span class="mapa-hoja"></span>
+        </span>
+        <span class="objeto-texto">
+          <span class="objeto-num">V.</span>
+          <span class="objeto-nombre">Mapa</span>
+          <span class="objeto-desc">El Polonio, dibujado a mano</span>
+        </span>
+      </summary>
+ 
+      <div class="panel panel--mapa">
+        <a href="#lb-mapa" class="item-media item-media--grande">
+          <img src="img/Mapa dibujado.png" alt="Mapa dibujado a mano de Cabo Polonio, con el faro, las dunas y el bar de Joselo" loading="lazy" onerror="this.parentElement.classList.add('sin-imagen')">
+          <span class="pie-media">El camino de arena, el faro y el bar — todo a mano.</span>
+        </a>
+      </div>
+    </details>
+ 
+    <!-- OBJETOS -->
+    <details class="objeto objeto--objetos">
+      <summary>
+        <span class="objeto-visual" aria-hidden="true">
+          <span class="caja-tapa"></span>
+        </span>
+        <span class="objeto-texto">
+          <span class="objeto-num">VI.</span>
+          <span class="objeto-nombre">Objetos</span>
+          <span class="objeto-desc">Cosas que se quedaron en el bar</span>
+        </span>
+      </summary>
+ 
+      <div class="panel panel--objetos">
+        <div class="grilla-media">
+ 
+          <a href="#lb-objeto-01" class="item-media">
+            <img src="img/Radio del tío.png" alt="Radio antigua, copa de vino, cigarrillos y anteojos del tío" loading="lazy" onerror="this.parentElement.classList.add('sin-imagen')">
+            <span class="pie-media">La radio del tío</span>
+          </a>
+ 
+          <a href="#lb-objeto-02" class="item-media">
+            <img src="img/mate.png" alt="Mate y termo sobre la mesa de madera" loading="lazy" onerror="this.parentElement.classList.add('sin-imagen')">
+            <span class="pie-media">El mate de siempre</span>
+          </a>
+ 
+        </div>
+      </div>
+    </details>
+ 
+  </div>
+</section>
+ 
+<!-- ============ CIERRE ============ -->
+<section class="cierre">
+  <p class="eyebrow eyebrow--claro">— el archivo sigue creciendo —</p>
+  <p class="cierre-texto">Con lo que aportan quienes pasan por Cabo Polonio.</p>
+  <a href="#inicio" class="volver">Volver arriba ↑</a>
+</section>
+ 
+<footer class="pie">
+  <p>Archivo del Bar de Joselo — a partir del cortometraje <em>Sin retorno</em>.</p>
+</footer>
+ 
+<!-- ============ LIGHTBOXES (CSS puro, vía :target) ============ -->
+ 
+<a href="#mesa" class="lightbox" id="lb-foto-01"><span class="lightbox-caja"><img src="img/Joselo joven con Tufi.png" alt="" onerror="this.style.display='none'"><span class="lightbox-pie">Primer verano con Tufi.</span><span class="lightbox-cerrar">Cerrar ×</span></span></a>
+<a href="#mesa" class="lightbox" id="lb-foto-02"><span class="lightbox-caja"><img src="img/El bar lleno.png" alt="" onerror="this.style.display='none'"><span class="lightbox-pie">Después del temporal.</span><span class="lightbox-cerrar">Cerrar ×</span></span></a>
+<a href="#mesa" class="lightbox" id="lb-foto-03"><span class="lightbox-caja"><img src="img/fachada-bar-de-joselo.png" alt="" onerror="this.style.display='none'"><span class="lightbox-pie">El bar, desde afuera.</span><span class="lightbox-cerrar">Cerrar ×</span></span></a>
+ 
+<a href="#mesa" class="lightbox" id="lb-cuaderno-tapa"><span class="lightbox-caja"><img src="img/CUADERNO DE PLANTAS-Tapa.png" alt="" onerror="this.style.display='none'"><span class="lightbox-pie">Cuaderno de Plantas.</span><span class="lightbox-cerrar">Cerrar ×</span></span></a>
+ 
+<a href="#mesa" class="lightbox" id="lb-cuaderno-indice"><span class="lightbox-caja"><img src="img/Índice.png" alt="" onerror="this.style.display='none'">
+  <details class="transcripcion">
+    <summary>Leer transcripción</summary>
+    <p>Marcela · Carqueja · Coronilla · Mburucuyá · Floripondio · Tilo</p>
+  </details>
+  <span class="lightbox-cerrar">Cerrar ×</span></span></a>
+ 
+<a href="#mesa" class="lightbox" id="lb-cuaderno-floripondio"><span class="lightbox-caja"><img src="img/Página del Floripondio.png" alt="" onerror="this.style.display='none'">
+  <details class="transcripcion">
+    <summary>Leer transcripción</summary>
+    <p>Floripondio.<br>Encontrado cerca de las dunas.<br>Flor muy perfumada.<br>Preguntar a Don Ernesto.</p>
+    <p class="transcripcion-tachado">(abajo, muy chiquito y tachado: probar)</p>
+  </details>
+  <span class="lightbox-cerrar">Cerrar ×</span></span></a>
+ 
+<a href="#mesa" class="lightbox" id="lb-carta-01"><span class="lightbox-caja"><img src="img/carta-de-un-visitante.png" alt="" onerror="this.style.display='none'">
+  <details class="transcripcion">
+    <summary>Leer transcripción</summary>
+    <p>Joselo,<br><br>No sé si te acordás de mí. Hace unos años llegué una tarde de tormenta y me abriste la puerta cuando el bar ya estaba cerrado.<br><br>Me dijiste que en un lugar como este nadie se queda afuera cuando sopla el viento.<br><br>Nunca me olvidé de esa frase.<br><br>Este verano vuelvo al Polonio.<br><br>Ojalá nos volvamos a cruzar.<br><br>Un abrazo,<br>Martín</p>
+  </details>
+  <span class="lightbox-cerrar">Cerrar ×</span></span></a>
+ 
+<a href="#mesa" class="lightbox" id="lb-carta-02"><span class="lightbox-caja"><img src="img/Carta escrita por Joselo (nunca enviada).png" alt="" onerror="this.style.display='none'">
+  <details class="transcripcion">
+    <summary>Leer transcripción</summary>
+    <p>Oscar,<br><br>Hace días que quiero escribirte y no encuentro la manera.<br><br>Nunca fui bueno diciendo las cosas.<br><br>Capaz porque siempre pensé que había tiempo.<br><br>Gracias por estar.<br><br>J.</p>
+  </details>
+  <span class="lightbox-cerrar">Cerrar ×</span></span></a>
+ 
+<a href="#mesa" class="lightbox" id="lb-libro-01"><span class="lightbox-caja"><img src="img/Libro abierto.png" alt="" onerror="this.style.display='none'"><span class="lightbox-pie">«Gracias por abrir aunque llegamos tarde.» «El mejor guiso del invierno.»</span><span class="lightbox-cerrar">Cerrar ×</span></span></a>
+<a href="#mesa" class="lightbox" id="lb-libro-02"><span class="lightbox-caja"><img src="img/libroabierto2.png" alt="" onerror="this.style.display='none'"><span class="lightbox-pie">«Prometimos volver.» «Nos vemos el verano que viene.»</span><span class="lightbox-cerrar">Cerrar ×</span></span></a>
+ 
+<a href="#mesa" class="lightbox" id="lb-mapa"><span class="lightbox-caja"><img src="img/Mapa dibujado.png" alt="" onerror="this.style.display='none'"><span class="lightbox-pie">El camino de arena, el faro y el bar.</span><span class="lightbox-cerrar">Cerrar ×</span></span></a>
+ 
+<a href="#mesa" class="lightbox" id="lb-objeto-01"><span class="lightbox-caja"><img src="img/Radio del tío.png" alt="" onerror="this.style.display='none'"><span class="lightbox-pie">La radio del tío.</span><span class="lightbox-cerrar">Cerrar ×</span></span></a>
+<a href="#mesa" class="lightbox" id="lb-objeto-02"><span class="lightbox-caja"><img src="img/mate.png" alt="" onerror="this.style.display='none'"><span class="lightbox-pie">El mate de siempre.</span><span class="lightbox-cerrar">Cerrar ×</span></span></a>
+ 
+</body>
+</html>
+ 
